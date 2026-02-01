@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /b \"c:\\\\Users\\\\via\\\\Documents\\\\Cursor\\\\Notification\")",
+      "Bash(findstr:*)",
+      "Bash(powershell -Command \"Set-Location ''c:\\\\Users\\\\via\\\\Documents\\\\Cursor\\\\Notification''; & .\\\\build.bat\")",
+      "Bash(./venv/Scripts/python.exe -m PyInstaller:*)",
+      "Bash(taskkill:*)",
+      "Bash(curl:*)",
+      "Bash(tasklist:*)",
+      "Bash(c:UsersviaDocumentsCursorNotificationbuild.bat)",
+      "Bash(cmd /c \"c:\\\\Users\\\\via\\\\Documents\\\\Cursor\\\\Notification\\\\build.bat\")",
+      "Bash(cmd /c \"taskkill /F /IM Notification.exe 2>nul & c:\\\\Users\\\\via\\\\Documents\\\\Cursor\\\\Notification\\\\venv\\\\Scripts\\\\python.exe -m PyInstaller --onefile --noconsole --name Notification --distpath c:\\\\Users\\\\via\\\\Documents\\\\Cursor\\\\Notification\\\\dist --workpath c:\\\\Users\\\\via\\\\Documents\\\\Cursor\\\\Notification\\\\build --specpath c:\\\\Users\\\\via\\\\Documents\\\\Cursor\\\\Notification c:\\\\Users\\\\via\\\\Documents\\\\Cursor\\\\Notification\\\\main.py\")",
+      "Bash(powershell -Command:*)"
+    ]
+  }
+}

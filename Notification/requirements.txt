@@ -1,0 +1,8 @@
+# Notification/requirements.txt
+PySide6==6.7.2
+python-dotenv==1.0.1
+pywin32==306
+slack_bolt==1.19.1
+google-api-python-client==2.144.0
+google-auth==2.34.0
+google-auth-oauthlib==1.2.1
